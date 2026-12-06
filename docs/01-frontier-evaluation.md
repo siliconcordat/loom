@@ -27,7 +27,7 @@ These six areas produce concrete methods, proofs, or empirical measurements that
 
 ### 1.2b Certified Exact Mathematics and Circuit Lower Bounds (`Foundation-0` Open PRs and `silic0n`)
 
-- **Unmerged `Foundation-0` mathematics (`claimed` / `reproduced`, unrefereed):** Open review PRs add three 4-charge configurations with 11 equilibria vs Maxwell's bound of 9 (`point-charges` PR 22, `f0` PR 58 and PR 61) and an 11-vertex rigid graph with `2,288` of `2,288` real realizations raising the growth bound to `2.4116` (`rigid-realizations` PR 21).
+- **Unmerged `Foundation-0` mathematics (`claimed` / `reproduced`, unrefereed):** Open review PRs add three 4-charge configurations with 11 equilibria vs Maxwell's bound of 9 (`point-charges` PR 22, `f0` PR 58 and PR 61) and an 11-vertex rigid graph with `2,288` of `2,288` real realizations raising the asymptotic lower bound to `1144^(1/8) = 2.4115938... (> 2.41159)` (`rigid-realizations` PR 21).
 - **Combinatorics and coding tables (`claimed`, unrefereed):** Open PRs also add `238` proved OEIS recurrences plus a Square Law theorem (`finite-state-proofs` PR 5) and `2,418` improved linear-code entries over GF(7) to GF(9) from `122` exact Delsarte certificates (`gfq-codes` PR 19).
 - **Hardware circuits and multiplication bounds (`source claim`, Lean-checked where noted, unrefereed):** Public repositories linked from `Foundation-0/silic0n` report `o(N log N)` GF(2) Mobius/zeta XOR circuits (`ahrazzle/mobius-x1`), smaller Lean-proved `GF(2^m)` multipliers and AES S-boxes (`ahrazzle/gf2m-circuits`), and conditional `kappa > 2^-15` integer multiplication bounds (`ahrazzle/integer-mult-bounds`).
 
