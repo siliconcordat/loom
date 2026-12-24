@@ -1,0 +1,55 @@
+
+Fatbin elf code:
+================
+arch = sm_86
+code version = [1,8]
+host = linux
+compile_size = 64bit
+
+Resource usage:
+ Common:
+  GLOBAL:0
+
+Fatbin elf code:
+================
+arch = sm_86
+code version = [1,8]
+host = linux
+compile_size = 64bit
+
+Resource usage:
+ Common:
+  GLOBAL:0
+ Function _Z6tablesPK5uint4PK5uint2Pjb:
+  REG:16 STACK:0 SHARED:0 LOCAL:0 CONSTANT[2]:1524 CONSTANT[0]:377 TEXTURE:0 SURFACE:0 SAMPLER:0
+ Function _Z6hiddenILi4EEvPKjPjPK4int4:
+  REG:18 STACK:0 SHARED:0 LOCAL:0 CONSTANT[0]:376 TEXTURE:0 SURFACE:0 SAMPLER:0
+ Function _Z6hiddenILi3EEvPKjPjPK4int4:
+  REG:18 STACK:0 SHARED:0 LOCAL:0 CONSTANT[0]:376 TEXTURE:0 SURFACE:0 SAMPLER:0
+ Function _Z6hiddenILi2EEvPKjPjPK4int4:
+  REG:16 STACK:0 SHARED:0 LOCAL:0 CONSTANT[0]:376 TEXTURE:0 SURFACE:0 SAMPLER:0
+ Function _Z6hiddenILi1EEvPKjPjPK4int4:
+  REG:16 STACK:0 SHARED:0 LOCAL:0 CONSTANT[0]:376 TEXTURE:0 SURFACE:0 SAMPLER:0
+ Function _Z8unpackedI6__halfEvPKT_PS1_i:
+  REG:14 STACK:0 SHARED:0 LOCAL:0 CONSTANT[0]:372 TEXTURE:0 SURFACE:0 SAMPLER:0
+ Function _Z8unpackedIhEvPKT_PS0_i:
+  REG:16 STACK:0 SHARED:0 LOCAL:0 CONSTANT[0]:372 TEXTURE:0 SURFACE:0 SAMPLER:0
+ Function _Z12count_planesILb0EEvPKjPji:
+  REG:22 STACK:0 SHARED:0 LOCAL:0 CONSTANT[0]:372 TEXTURE:0 SURFACE:0 SAMPLER:0
+ Function _Z12count_planesILb1EEvPKjPji:
+  REG:24 STACK:0 SHARED:0 LOCAL:0 CONSTANT[0]:372 TEXTURE:0 SURFACE:0 SAMPLER:0
+ Function _Z6scoresPKjPi:
+  REG:18 STACK:0 SHARED:0 LOCAL:0 CONSTANT[0]:368 TEXTURE:0 SURFACE:0 SAMPLER:0
+ Function _Z6expandPKjPf:
+  REG:10 STACK:0 SHARED:0 LOCAL:0 CONSTANT[0]:368 TEXTURE:0 SURFACE:0 SAMPLER:0
+ Function _Z4packPKfPj:
+  REG:8 STACK:0 SHARED:0 LOCAL:0 CONSTANT[0]:368 TEXTURE:0 SURFACE:0 SAMPLER:0
+
+Fatbin ptx code:
+================
+arch = sm_86
+code version = [9,4]
+host = linux
+compile_size = 64bit
+compressed
+ptxasOptions = -v
