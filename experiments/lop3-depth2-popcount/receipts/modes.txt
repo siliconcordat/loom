@@ -1,0 +1,3 @@
+7c5915f25df6b46bb6155578f01ba99a8d80f7f4fd2df263b4d60e5e605648f5  receipts/exact.json
+7c5915f25df6b46bb6155578f01ba99a8d80f7f4fd2df263b4d60e5e605648f5  receipts/optimized.json
+7c5915f25df6b46bb6155578f01ba99a8d80f7f4fd2df263b4d60e5e605648f5  receipts/strict.json
