@@ -29,6 +29,7 @@ This repository holds research, mathematical proofs, roofline arithmetic, and an
 | [`scripts/verify_math.py`](scripts/verify_math.py) | Standard-library `unittest` suite checking every bound and roofline table in `docs/01` through `docs/04` | Passing (7/7) |
 | [`scripts/verify_convergences.py`](scripts/verify_convergences.py) | Standard-library `unittest` and simulation suite checking `docs/05` (zone compiler, cliff duality, quantized packing) | Passing (3/3) |
 | [`scripts/verify_lattice.py`](scripts/verify_lattice.py) | Standard-library `unittest` and rollout suite checking `docs/07` (shared-token isolation, `RMSNorm` bleed, KV re-poisoning, `L_0` decay, FiLM packing, L1 rooflines) | Passing (4/4) |
+| [`studies/cayley-fabric-eval/`](studies/cayley-fabric-eval/) | Matched-budget hardware evaluation of the 432-node Cayley fabric: honest NO_PROMOTION verdict on both arms, exact rational congestion certificates, self-contained verifier and mutation suite | Complete (269/269 checks, 61/61 mutants) |
 
 ## Check the Math
 
