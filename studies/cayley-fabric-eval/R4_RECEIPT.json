@@ -1,0 +1,51 @@
+{
+ "battery_ok": true,
+ "battery_sha256": [
+  "aa81def5b926feff83f02457202ba07fbdbdad9bbc89c861bd58a7cb6eb5b589",
+  "aa81def5b926feff83f02457202ba07fbdbdad9bbc89c861bd58a7cb6eb5b589",
+  "aa81def5b926feff83f02457202ba07fbdbdad9bbc89c861bd58a7cb6eb5b589"
+ ],
+ "files": {
+  "ADVERSARIAL_FINDINGS.md": "69d9430ac4c5dceee242230136cf10c81bfb3aab92b743abf3b21ec3585b6468",
+  "INTERFACE_CONTRACT.md": "2fce3aeda3b23636866dbc0e74b6f9928b019fdc72b17bac17111cb6de420ef5",
+  "cayley_fabric/__init__.py": "4d5640193d2c8333aec0f104ed2e8053c0428ed5e7882f5ab1f16b068f244ece",
+  "cayley_fabric/collectives.py": "a02a482dbf5d0d9996e77eec69d5f79fc4dd5e3366ff6d3adbdcc36f538042a7",
+  "cayley_fabric/math_certs.py": "4753348731cf7d9dc5aa2edecbe560d0cd5bef67b5a196a1b602729d120061c4",
+  "cayley_fabric/mutate_fabric.py": "7cc9cccab0eb0efb9c90566c1e18ce740f9ed08b055404168d4ddb7c545b3bad",
+  "cayley_fabric/routing.py": "4882a4160cf12c913cb644087498166d75757c16d6f54bef5db7651b3d08fbaa",
+  "cayley_fabric/run_r4.py": "03899ec3d3b47e98332ba55dc4bd7571b9399be7e0c409e2594561fa6a32f675",
+  "cayley_fabric/simulator.py": "abab55879e7001098a7a02339b89ed9b3cd226fa610f154402d862eb4b92884b",
+  "cayley_fabric/topologies.py": "925156cc3e46a3938287aa9608061652e67663bf5d43f9f11322bbb6bc5a0130",
+  "cayley_fabric/verify_fabric.py": "1ed33564fde6cff9f7197863bbd87ad1d813bb23e64a7c1c2f44580e1954b001",
+  "cayley_fabric/workloads.py": "b996cc5f4cc4203ddc0413ad95397bd8c8ae937d16719eaacf077a039084578b"
+ },
+ "flag_combos": [
+  [
+   "-I",
+   "-B"
+  ],
+  [
+   "-I",
+   "-O",
+   "-B"
+  ],
+  [
+   "-I",
+   "-B",
+   "-W",
+   "error"
+  ]
+ ],
+ "lint_ok": true,
+ "mutate_ok": true,
+ "n_mutants": 61,
+ "n_mutants_killed": 61,
+ "n_verify_checks": 203,
+ "ok": true,
+ "parity_ok": true,
+ "probes_ok": true,
+ "python": "3.14.8",
+ "schema": "cayley-fabric-r4-receipt/1",
+ "sim_parity_ok": true,
+ "verify_ok": true
+}
